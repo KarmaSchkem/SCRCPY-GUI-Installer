@@ -9,7 +9,7 @@ scrcpy permet d’afficher et de contrôler un téléphone Android depuis un PC.
 
 | Affichage | Nouvel écran | Contrôles |
 |---|---|---|
-| ![Onglet Affichage](affichage.png) | ![Onglet Nouvel écran](nouvel-ecran.png) | ![Onglet Contrôles](controles.png) |
+| ![Onglet Affichage](Images/affichage.png) | ![Onglet Nouvel écran](Images/nouvel-ecran.png) | ![Onglet Contrôles](Images/controles.png) |
 
 ## Fonctionnalités
 
