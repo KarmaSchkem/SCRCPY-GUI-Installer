@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36807106/README.md)
 # SCRCPY GUI & Installer
 
 Une interface graphique Windows pour [scrcpy](https://github.com/Genymobile/scrcpy), et un installateur qui télécharge la dernière version de scrcpy depuis GitHub.
